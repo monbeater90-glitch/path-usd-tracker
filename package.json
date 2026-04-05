@@ -1,0 +1,9 @@
+{
+  "name": "path-usd-tracker",
+  "version": "1.0.0",
+  "description": "Real-time PATH/USD token price tracker",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {}
+}
